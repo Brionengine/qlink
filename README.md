@@ -59,3 +59,7 @@ several hundred times faster for correction while the circuit runs.
 - `qlink.py`: connects everything, learns the noise from the alarms alone, shares out the work, and hands a lost machine's work to the others.
 - `deploy/all.sh`: builds and installs the node program.
 - `tests/`: the decoder against the exact sum over all errors, nonsense requests, a machine that fails in the middle of its work.
+
+## License
+
+MIT, see `LICENSE`. It covers the files in this repository. NVIDIA's CUDA-Q Realtime is not included here: you download it yourself, and it has its own license (Apache 2.0).
