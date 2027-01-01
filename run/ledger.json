@@ -43,14 +43,6 @@
    "sha256": "8aecca159ddafff38dc84913fd211640daba5a0962907fce44771eea0fd3f560"
   },
   {
-   "claim": "First real run with the pool: ibm_fez, 7 wrong of 153,840; the ibm_kingston job was still in IBM's queue when this was saved",
-   "kind": "measured",
-   "source": "IBM job dcrp51917j4s73ddik9g",
-   "at": "2027-01-01T11:59:36+00:00",
-   "file": "evidence/first-real-run.txt",
-   "sha256": "945f681806886763abdbff2b1bef838225fbcc0d7946f14a68dfc252ca4095ab"
-  },
-  {
    "claim": "On 576,900 real alarm patterns the pool's middle speed was 129,000 a second against 114,000 for the GPU machine alone; faster in 7 of 8 alternating pairs, identical answers",
    "kind": "measured",
    "source": "8 alternating rounds",
@@ -65,6 +57,14 @@
    "at": "2027-01-01T12:04:33+00:00",
    "file": "evidence/bench-three-times.json",
    "sha256": "4338e016d761ffb23bf4c9048af93babe87ddc69bd1e557928cc096dd715fe69"
+  },
+  {
+   "claim": "First real run with the pool, ibm_kingston and ibm_fez: 9 wrong of 384,600 protected qubits; matching decoder also 9, majority vote 220",
+   "kind": "hardware",
+   "source": "IBM jobs dcrp55117j4s73ddikd0 and dcrp51917j4s73ddik9g",
+   "at": "2027-01-01T12:16:19+00:00",
+   "file": "evidence/first-real-run.json",
+   "sha256": "23ac530362ec05aff4e224a2204c6e1ccba3b48fd419d67de605674cde789577"
   }
  ]
 }

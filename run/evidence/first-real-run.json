@@ -1,0 +1,17 @@
+{
+ "is_simulator": false,
+ "job_id": "dcrp51917j4s73ddik9g",
+ "job_ids": {
+  "ibm_fez": "dcrp51917j4s73ddik9g",
+  "ibm_kingston": "dcrp55117j4s73ddikd0"
+ },
+ "judged": 384600,
+ "wrong": 9,
+ "matching_decoder_wrong": 9,
+ "vote_wrong": 220,
+ "single_data_qubit_right": {
+  "ibm_fez": 0.8876,
+  "ibm_kingston": 0.9025
+ },
+ "source": "runs/real-20270101-064719/result.json"
+}

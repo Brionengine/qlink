@@ -35,9 +35,23 @@ several hundred times faster for correction while the circuit runs.
 - Every machine gave the same answer for every pattern.
 - The line is the limit, not the GPU: it computes about 580,000 a second, but it is 426 ms away.
 - On 1,153,800 real runs the decoder got 3 wrong. The matching decoder used before got 2, so neither is shown to be better.
-- First real run with the pool: `ibm_fez`, 7 wrong of 153,840 protected qubits. The `ibm_kingston` job was still in IBM's queue when this was written.
 - Each protected qubit is one stored bit or superposition, guarded against one kind of error, in a line of 15 data qubits. These are not full logical qubits.
 - This is ordinary computing that serves quantum processors. Nothing here makes other work faster by quantum means.
+
+### The first real run
+
+Both IBM processors got a job at the same time, and the whole pool decoded what came back. Nothing was discarded.
+
+| Real processor | Protected qubits | At once | Wrong | Right |
+|---|---|---|---|---|
+| `ibm_kingston` | 230,760 | 3 | 2 | 99.999% |
+| `ibm_fez` | 153,840 | 2 | 7 | 99.995% |
+| **Both** | **384,600** | | **9** | **99.998%** |
+
+- On the same read-outs, a majority vote without the checks got 220 wrong, and the matching decoder used before got 9, the same as this one.
+- A single data qubit without correction was right about 90% of the time on `ibm_kingston` and 89% on `ibm_fez`.
+- Each processor's read-outs were decoded in 4 to 6 seconds. The `ibm_kingston` job waited in IBM's queue and was picked up later with `qlink.py collect`.
+- Raw read-outs and results: `runs/real-20270101-064719/`.
 
 `run/` holds the evidence for each claim, with checksums. Server names were replaced by neutral ones.
 
