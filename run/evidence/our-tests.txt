@@ -1,0 +1,15 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 
+rootdir: qlink
+plugins: anyio-4.16.0
+collecting ... collected 7 items
+
+tests/test_qlink.py::test_equals_listing_every_error[3-2] PASSED         [ 14%]
+tests/test_qlink.py::test_equals_listing_every_error[3-4] PASSED         [ 28%]
+tests/test_qlink.py::test_equals_listing_every_error[5-3] PASSED         [ 42%]
+tests/test_qlink.py::test_equals_listing_every_error[6-2] PASSED         [ 57%]
+tests/test_qlink.py::test_refuses_nonsense PASSED                        [ 71%]
+tests/test_qlink.py::test_pool_equals_one_machine_even_if_one_dies PASSED [ 85%]
+tests/test_qlink.py::test_all_machines_lost_is_an_error PASSED           [100%]
+
+============================== 7 passed in 4.86s ===============================

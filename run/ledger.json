@@ -1,0 +1,70 @@
+{
+ "question": "Can an NVIDIA GPU, AMD processors and quantum processors work as one pool, using the software of NVQLink?",
+ "created": "2027-01-01T11:59:36+00:00",
+ "claims": [
+  {
+   "claim": "NVIDIA's CUDA-Q Realtime (the software of NVQLink) builds on a DGX Spark and passes 118 of 118 of its own tests",
+   "kind": "measured",
+   "source": "ctest",
+   "at": "2027-01-01T11:59:36+00:00",
+   "file": "evidence/nvidia-tests-on-spark.txt",
+   "sha256": "486e67eb1e60a74017ac4e2a05dd50c50144c80d3d1736f6cd345b984eea2467"
+  },
+  {
+   "claim": "The decoder equals the exact sum over all errors (4 sizes), refuses bad requests, and the pool survives a failing machine: 7 of 7 tests",
+   "kind": "measured",
+   "source": "tests/test_qlink.py",
+   "at": "2027-01-01T11:59:36+00:00",
+   "file": "evidence/our-tests.txt",
+   "sha256": "8bbe2e8b6ed309f0825daa5fb2a286dc24c17f9f96c9e1f32bd65ba3026c7f56"
+  },
+  {
+   "claim": "NVIDIA's dispatcher adds 0.1 to 0.2 microseconds inside a machine; decoding one run takes 0.45 ms on the GPU and about 0.9 ms on the AMD servers",
+   "kind": "measured",
+   "source": "qlink-node --latency",
+   "at": "2027-01-01T11:59:36+00:00",
+   "file": "evidence/latency.txt",
+   "sha256": "953997002e380bd0a085a6be22b96c2aeccfadcc11507272c918dba5c1bfc9d0"
+  },
+  {
+   "claim": "The GPU machine is 426 ms away and the AMD servers 20 ms",
+   "kind": "measured",
+   "source": "qlink.py check",
+   "at": "2027-01-01T11:59:36+00:00",
+   "file": "evidence/check.json",
+   "sha256": "049e37b9747753815c8bf72a5183149bb816ed61e0ae4b0f43766d38b6bb0bdf"
+  },
+  {
+   "claim": "On 1,153,800 real runs from ibm_kingston the decoder got 3 wrong; the matching decoder used before got 2, so neither is shown to be better",
+   "kind": "measured",
+   "source": "pool of all three machines",
+   "at": "2027-01-01T11:59:36+00:00",
+   "file": "evidence/all-real-runs-of-the-day.txt",
+   "sha256": "8aecca159ddafff38dc84913fd211640daba5a0962907fce44771eea0fd3f560"
+  },
+  {
+   "claim": "First real run with the pool: ibm_fez, 7 wrong of 153,840; the ibm_kingston job was still in IBM's queue when this was saved",
+   "kind": "measured",
+   "source": "IBM job dcrp51917j4s73ddik9g",
+   "at": "2027-01-01T11:59:36+00:00",
+   "file": "evidence/first-real-run.txt",
+   "sha256": "945f681806886763abdbff2b1bef838225fbcc0d7946f14a68dfc252ca4095ab"
+  },
+  {
+   "claim": "On 576,900 real alarm patterns the pool's middle speed was 129,000 a second against 114,000 for the GPU machine alone; faster in 7 of 8 alternating pairs, identical answers",
+   "kind": "measured",
+   "source": "8 alternating rounds",
+   "at": "2027-01-01T12:04:33+00:00",
+   "file": "evidence/alternating-rounds.json",
+   "sha256": "e466e3960b60d7226691cf10841256c230fb894980f4b9511f51dbc802c97e84"
+  },
+  {
+   "claim": "Each AMD server alone: 24,000 to 35,000 a second in three rounds, with the same answers as the GPU",
+   "kind": "measured",
+   "source": "qlink.py bench",
+   "at": "2027-01-01T12:04:33+00:00",
+   "file": "evidence/bench-three-times.json",
+   "sha256": "4338e016d761ffb23bf4c9048af93babe87ddc69bd1e557928cc096dd715fe69"
+  }
+ ]
+}

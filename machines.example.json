@@ -1,0 +1,5 @@
+[
+  {"name": "NVIDIA DGX Spark", "chunk": 16384, "lines": 4, "command": ["ssh", "-C", "-o", "BatchMode=yes", "-o", "ConnectTimeout=10", "-o", "ServerAliveInterval=10", "my-gpu-machine", "qlink/out/qlink-node"]},
+  {"name": "AMD EPYC A", "chunk": 4096, "command": ["ssh", "-C", "-o", "BatchMode=yes", "-o", "ConnectTimeout=10", "-o", "ServerAliveInterval=10", "my-amd-server-a", "qlink/out/qlink-node"]},
+  {"name": "AMD EPYC B", "chunk": 4096, "command": ["ssh", "-C", "-o", "BatchMode=yes", "-o", "ConnectTimeout=10", "-o", "ServerAliveInterval=10", "my-amd-server-b", "qlink/out/qlink-node"]}
+]

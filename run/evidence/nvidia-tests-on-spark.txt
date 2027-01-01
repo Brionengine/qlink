@@ -1,0 +1,130 @@
+ 52/118 Test  #53: GpuDataplaneTest.RelinksAfterAFailedLink ...................................................   Passed    1.93 sec
+        Start  60: GpuDataplaneTest.SetBridgeRefusesAProviderWithoutDeviceCode
+ 53/118 Test  #51: GpuDataplaneTest.RefusesHandlersFromASecondBinary ..........................................   Passed    2.47 sec
+        Start  61: cudaq_realtime_public_headers_without_nvjitlink
+ 54/118 Test  #61: cudaq_realtime_public_headers_without_nvjitlink ............................................   Passed    0.01 sec
+        Start  62: cudaq_realtime_without_dynamic_cuda_dependencies
+ 55/118 Test  #62: cudaq_realtime_without_dynamic_cuda_dependencies ...........................................   Passed    0.02 sec
+        Start  63: test_playback_provider.UdpPlayback.ProgressesWithoutStatusPolling
+ 56/118 Test  #63: test_playback_provider.UdpPlayback.ProgressesWithoutStatusPolling ..........................   Passed    0.10 sec
+        Start  64: test_playback_provider.Udp/PlaybackProviderTest.RejectsInvalidBuffersAndDurations/false
+ 57/118 Test  #64: test_playback_provider.Udp/PlaybackProviderTest.RejectsInvalidBuffersAndDurations/false ....   Passed    0.00 sec
+        Start  65: validation_runner_options
+ 58/118 Test  #54: GpuDataplaneTest.RefusesUnknownNames .......................................................   Passed    1.97 sec
+        Start  66: playback_udp_peer_paced
+ 59/118 Test  #55: GpuDataplaneTest.OnlyADeviceUnifiedDispatcherLinks .........................................   Passed    1.83 sec
+        Start  67: playback_udp_peer_corrupt
+ 60/118 Test  #56: GpuDataplaneTest.ReaderSeesNoCodeInABinaryWithoutIt ........................................   Passed    1.86 sec
+        Start  68: playback_udp_peer_omit
+ 61/118 Test  #57: GpuDataplaneTest.ReaderGivesEachBinaryItsOwnCode ...........................................   Passed    1.91 sec
+        Start  69: playback_udp_peer_delayed
+ 62/118 Test  #67: playback_udp_peer_corrupt ..................................................................   Passed    0.35 sec
+        Start  70: playback_udp_peer_late-duplicate
+ 63/118 Test  #66: playback_udp_peer_paced ....................................................................   Passed    0.50 sec
+        Start  71: validation_app_udp_contract
+ 64/118 Test  #58: GpuDataplaneTest.AProviderImageThatCannotLinkFailsTheLink ..................................   Passed    1.85 sec
+        Start  72: UdpBridgeProvider.LoadsAndCreatesPlainBridgeWithoutCudaRuntime
+ 65/118 Test  #72: UdpBridgeProvider.LoadsAndCreatesPlainBridgeWithoutCudaRuntime .............................   Passed    0.00 sec
+        Start  73: UdpBridgeProvider.RefusesCpuDataplaneWithoutUnified
+ 66/118 Test  #73: UdpBridgeProvider.RefusesCpuDataplaneWithoutUnified ........................................   Passed    0.00 sec
+        Start  74: UdpBridgeProvider.GetRingBufferServesRingShapeOnly
+ 67/118 Test  #74: UdpBridgeProvider.GetRingBufferServesRingShapeOnly .........................................   Passed    0.00 sec
+        Start  75: UdpBridgeProvider.TransportContextRingForwardsToGetRingBuffer
+ 68/118 Test  #75: UdpBridgeProvider.TransportContextRingForwardsToGetRingBuffer ..............................   Passed    0.00 sec
+        Start  76: UdpBridgeProvider.ExposesCpuDataplaneWithUnified
+ 69/118 Test  #76: UdpBridgeProvider.ExposesCpuDataplaneWithUnified ...........................................   Passed    0.00 sec
+        Start  77: UdpBridgeProvider.AnswersUnifiedWithNoDispatcherOverride
+ 70/118 Test  #77: UdpBridgeProvider.AnswersUnifiedWithNoDispatcherOverride ...................................   Passed    0.00 sec
+        Start  78: UdpUnifiedWiringTest.HooksRoundTripThroughTheAdvertisedRings
+ 71/118 Test  #78: UdpUnifiedWiringTest.HooksRoundTripThroughTheAdvertisedRings ...............................   Passed    0.00 sec
+        Start  79: UdpUnifiedWiringTest.LaunchDoesNotStartAPumpThatRacesTheHooks
+ 72/118 Test  #59: GpuDataplaneTest.SetBridgeRefusesAFailedOverrideQuery ......................................   Passed    1.17 sec
+        Start  80: UdpUnifiedWiringTest.HookFailuresReachTheCallerAsErrors
+ 73/118 Test  #80: UdpUnifiedWiringTest.HookFailuresReachTheCallerAsErrors ....................................   Passed    0.00 sec
+        Start  81: SetBridgeTest.HostRingServesARequest
+ 74/118 Test  #79: UdpUnifiedWiringTest.LaunchDoesNotStartAPumpThatRacesTheHooks ..............................   Passed    0.25 sec
+        Start  82: SetBridgeTest.HostUnifiedServesARequest
+ 75/118 Test  #82: SetBridgeTest.HostUnifiedServesARequest ....................................................   Passed    0.00 sec
+        Start  83: SetBridgeTest.GetProcessedIsZeroBeforeStart
+ 76/118 Test  #83: SetBridgeTest.GetProcessedIsZeroBeforeStart ................................................   Passed    0.00 sec
+        Start  84: SetBridgeTest.SetControlStillOverridesTheWords
+ 77/118 Test  #81: SetBridgeTest.HostRingServesARequest .......................................................   Passed    0.11 sec
+        Start  85: SetBridgeTest.SetControlIsRefusedWhileRunning
+ 78/118 Test  #85: SetBridgeTest.SetControlIsRefusedWhileRunning ..............................................   Passed    0.00 sec
+        Start  86: SetBridgeTest.RefusesShapesTheProviderDoesNotServe
+ 79/118 Test  #86: SetBridgeTest.RefusesShapesTheProviderDoesNotServe .........................................   Passed    0.00 sec
+        Start  87: SetBridgeTest.TakesGeometryFromTheBridgeAndRefusesAMismatch
+ 80/118 Test  #87: SetBridgeTest.TakesGeometryFromTheBridgeAndRefusesAMismatch ................................   Passed    0.00 sec
+        Start  88: SetBridgeTest.ADispatcherTakesOneBridge
+ 81/118 Test  #88: SetBridgeTest.ADispatcherTakesOneBridge ....................................................   Passed    0.00 sec
+        Start  89: SetBridgeTest.ABridgeDrivesOneDispatcher
+ 82/118 Test  #89: SetBridgeTest.ABridgeDrivesOneDispatcher ...................................................   Passed    0.00 sec
+        Start  90: SetBridgeTest.TwoBridgesOfOneProviderServeTwoDispatchers
+ 83/118 Test  #60: GpuDataplaneTest.SetBridgeRefusesAProviderWithoutDeviceCode ................................   Passed    1.14 sec
+        Start  91: SetBridgeTest.DestroyingABridgeFirstReleasesIt
+ 84/118 Test  #91: SetBridgeTest.DestroyingABridgeFirstReleasesIt .............................................   Passed    0.00 sec
+        Start  92: Shapes/UdpTwoProcess.IncrementsStringPayload/ring
+ 85/118 Test  #84: SetBridgeTest.SetControlStillOverridesTheWords .............................................   Passed    0.11 sec
+        Start  93: Shapes/UdpTwoProcess.IncrementsStringPayload/unified
+ 86/118 Test  #70: playback_udp_peer_late-duplicate ...........................................................   Passed    0.43 sec
+        Start  94: Shapes/UdpTwoProcess.IncrementsBurstAcrossRingWrap/ring
+ 87/118 Test  #93: Shapes/UdpTwoProcess.IncrementsStringPayload/unified .......................................   Passed    0.15 sec
+        Start  95: Shapes/UdpTwoProcess.IncrementsBurstAcrossRingWrap/unified
+ 88/118 Test  #71: validation_app_udp_contract ................................................................   Passed    0.56 sec
+        Start  96: Shapes/UdpTwoProcess.DropsBadMagic/ring
+ 89/118 Test  #92: Shapes/UdpTwoProcess.IncrementsStringPayload/ring ..........................................   Passed    0.22 sec
+        Start  97: Shapes/UdpTwoProcess.DropsBadMagic/unified
+ 90/118 Test  #94: Shapes/UdpTwoProcess.IncrementsBurstAcrossRingWrap/ring ....................................   Passed    0.22 sec
+        Start  98: Shapes/UdpTwoProcess.DropsUnknownFunctionId/ring
+ 91/118 Test  #69: playback_udp_peer_delayed ..................................................................   Passed    0.70 sec
+        Start  99: Shapes/UdpTwoProcess.DropsUnknownFunctionId/unified
+ 92/118 Test  #90: SetBridgeTest.TwoBridgesOfOneProviderServeTwoDispatchers ...................................   Passed    0.32 sec
+        Start 100: Shapes/UdpTwoProcess.ReportsProcessedCount/ring
+ 93/118 Test  #95: Shapes/UdpTwoProcess.IncrementsBurstAcrossRingWrap/unified .................................   Passed    0.16 sec
+        Start 101: Shapes/UdpTwoProcess.ReportsProcessedCount/unified
+ 94/118 Test #101: Shapes/UdpTwoProcess.ReportsProcessedCount/unified .........................................   Passed    0.11 sec
+        Start 102: test_udp_transceiver.UdpTransceiverLifecycle.RejectsInvalidArguments
+ 95/118 Test #102: test_udp_transceiver.UdpTransceiverLifecycle.RejectsInvalidArguments .......................   Passed    0.00 sec
+        Start 103: test_udp_transceiver.UdpTransceiverLifecycle.BindToConfigurableAddress
+ 96/118 Test #103: test_udp_transceiver.UdpTransceiverLifecycle.BindToConfigurableAddress .....................   Passed    0.00 sec
+        Start 104: test_udp_transceiver.UdpTransceiverLifecycle.DeliversAcrossAnyInterfaceBind
+ 97/118 Test #100: Shapes/UdpTwoProcess.ReportsProcessedCount/ring ............................................   Passed    0.22 sec
+        Start 105: test_udp_transceiver.UdpTransceiverLifecycle.StartRequiresSocketAndCloseIsIdempotent
+ 98/118 Test #105: test_udp_transceiver.UdpTransceiverLifecycle.StartRequiresSocketAndCloseIsIdempotent .......   Passed    0.00 sec
+        Start 106: test_udp_transceiver.UdpTransceiverPairTest.DeliversPublishedSlotToServiceRxRing
+ 99/118 Test #104: test_udp_transceiver.UdpTransceiverLifecycle.DeliversAcrossAnyInterfaceBind ................   Passed    0.11 sec
+        Start 107: test_udp_transceiver.UdpTransceiverPairTest.RoundTripsResponseToCallerRxRing
+100/118 Test #106: test_udp_transceiver.UdpTransceiverPairTest.DeliversPublishedSlotToServiceRxRing ...........   Passed    0.21 sec
+        Start 108: test_udp_transceiver.UdpTransceiverPairTest.FillsRxSlotsInStrictRingOrder
+101/118 Test  #97: Shapes/UdpTwoProcess.DropsBadMagic/unified .................................................   Passed    0.52 sec
+        Start 109: test_udp_transceiver.UdpTransceiverPairTest.ShipsWrappingPublishBurstInFifoOrder
+102/118 Test #107: test_udp_transceiver.UdpTransceiverPairTest.RoundTripsResponseToCallerRxRing ...............   Passed    0.21 sec
+        Start 110: test_udp_transceiver.UdpTransceiverPairTest.DropsDatagramsLargerThanOwnStride
+103/118 Test  #99: Shapes/UdpTwoProcess.DropsUnknownFunctionId/unified ........................................   Passed    0.52 sec
+        Start 111: test_udp_transceiver.UdpUnifiedServiceTest.StartSpawnsNoPumpThreads
+104/118 Test #108: test_udp_transceiver.UdpTransceiverPairTest.FillsRxSlotsInStrictRingOrder ..................   Passed    0.10 sec
+        Start 112: test_udp_transceiver.UdpUnifiedServiceTest.RxPollReportsSlotByValueAndLeavesRxFlagsAlone
+105/118 Test  #68: playback_udp_peer_omit .....................................................................   Passed    1.55 sec
+        Start 113: test_udp_transceiver.UdpUnifiedServiceTest.HooksRoundTripToCaller
+106/118 Test  #98: Shapes/UdpTwoProcess.DropsUnknownFunctionId/ring ...........................................   Passed    0.62 sec
+        Start 114: test_udp_transceiver.UdpUnifiedServiceTest.RxPollBackPressuresOnPendingTxFlag
+107/118 Test  #96: Shapes/UdpTwoProcess.DropsBadMagic/ring ....................................................   Passed    0.74 sec
+        Start 115: test_udp_transceiver.UdpUnifiedServiceTest.RxPollFillsSlotsInStrictRingOrder
+108/118 Test #112: test_udp_transceiver.UdpUnifiedServiceTest.RxPollReportsSlotByValueAndLeavesRxFlagsAlone ...   Passed    0.10 sec
+        Start 116: test_udp_transceiver.UdpUnifiedServiceTest.DropsOversizeDatagramInUnifiedMode
+109/118 Test #109: test_udp_transceiver.UdpTransceiverPairTest.ShipsWrappingPublishBurstInFifoOrder ...........   Passed    0.21 sec
+        Start 117: test_udp_transceiver.UdpUnifiedServiceTest.RejectsMisuse
+110/118 Test #117: test_udp_transceiver.UdpUnifiedServiceTest.RejectsMisuse ...................................   Passed    0.00 sec
+        Start 118: test_udp_transceiver.UdpUnifiedLifecycle.PublishNeedsAPeerAndSetUnifiedPrecedesStart
+111/118 Test #118: test_udp_transceiver.UdpUnifiedLifecycle.PublishNeedsAPeerAndSetUnifiedPrecedesStart .......   Passed    0.00 sec
+112/118 Test #113: test_udp_transceiver.UdpUnifiedServiceTest.HooksRoundTripToCaller ..........................   Passed    0.10 sec
+113/118 Test #115: test_udp_transceiver.UdpUnifiedServiceTest.RxPollFillsSlotsInStrictRingOrder ...............   Passed    0.10 sec
+114/118 Test #111: test_udp_transceiver.UdpUnifiedServiceTest.StartSpawnsNoPumpThreads ........................   Passed    0.31 sec
+115/118 Test #114: test_udp_transceiver.UdpUnifiedServiceTest.RxPollBackPressuresOnPendingTxFlag ..............   Passed    0.31 sec
+116/118 Test #110: test_udp_transceiver.UdpTransceiverPairTest.DropsDatagramsLargerThanOwnStride ..............   Passed    0.42 sec
+117/118 Test #116: test_udp_transceiver.UdpUnifiedServiceTest.DropsOversizeDatagramInUnifiedMode ..............   Passed    0.31 sec
+118/118 Test  #65: validation_runner_options ..................................................................   Passed    4.11 sec
+
+100% tests passed out of 118
+
+Total Test time (real) =  13.98 sec

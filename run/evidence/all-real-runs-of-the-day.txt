@@ -1,0 +1,19 @@
+[('NVIDIA DGX Spark', 'NVIDIA GB10 GPU'), ('NVIDIA DGX Spark', 'NVIDIA GB10 GPU'), ('NVIDIA DGX Spark', 'NVIDIA GB10 GPU'), ('NVIDIA DGX Spark', 'NVIDIA GB10 GPU'), ('AMD EPYC A', 'AMD EPYC 9V45 96-Core Processor, 4 threads'), ('AMD EPYC B', 'AMD EPYC-Milan Processor, 4 threads')]
+wrong/judged {'bit': [1, 576900], 'phase': [2, 576900]} prepare 5.1 s all 6.9 s
+{
+"NVIDIA DGX Spark": {
+"runs": 812102,
+"pieces": 71,
+"compute_s": 2.641004067000001
+},
+"AMD EPYC A": {
+"runs": 150994,
+"pieces": 39,
+"compute_s": 4.882604762
+},
+"AMD EPYC B": {
+"runs": 190704,
+"pieces": 43,
+"compute_s": 5.783140932
+}
+}

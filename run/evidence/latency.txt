@@ -1,0 +1,9 @@
+NVIDIA DGX Spark
+echo: middle 0.19 us, 99% under 0.21 us
+decode one run: middle 446.86 us, 99% under 455.30 us
+AMD EPYC B
+echo: middle 0.19 us, 99% under 0.21 us
+decode one run: middle 963.35 us, 99% under 1224.62 us
+AMD EPYC A
+echo: middle 0.09 us, 99% under 0.14 us
+decode one run: middle 879.65 us, 99% under 1737.30 us

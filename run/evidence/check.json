@@ -1,0 +1,23 @@
+[
+ {
+  "machine": "AMD EPYC B",
+  "hardware": "AMD EPYC-Milan Processor, 4 threads",
+  "round_trip_ms": 20.4,
+  "there_and_back_MB_per_s": 4.6,
+  "decodes_per_s": 25666
+ },
+ {
+  "machine": "AMD EPYC A",
+  "hardware": "AMD EPYC 9V45 96-Core Processor, 4 threads",
+  "round_trip_ms": 20.6,
+  "there_and_back_MB_per_s": 4.6,
+  "decodes_per_s": 24661
+ },
+ {
+  "machine": "NVIDIA DGX Spark",
+  "hardware": "NVIDIA GB10 GPU",
+  "round_trip_ms": 425.7,
+  "there_and_back_MB_per_s": 0.4,
+  "decodes_per_s": 578148
+ }
+]

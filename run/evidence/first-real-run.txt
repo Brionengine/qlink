@@ -1,0 +1,7 @@
+   5.9 s  connected: NVIDIA DGX Spark (NVIDIA GB10 GPU), AMD EPYC A (AMD EPYC 9V45 96-Core Processor, 4 threads), AMD EPYC B (AMD EPYC-Milan Processor, 4 threads)
+  55.9 s  ibm_fez: job dcrp51917j4s73ddik9g sent, 2 protected qubits at once
+  70.9 s  ibm_kingston: job dcrp55117j4s73ddikd0 sent, 3 protected qubits at once
+  77.1 s  ibm_fez: read-outs arrived, sharing them out
+ 105.2 s  ibm_fez: 7 wrong of 153,840, decoded in 4.1 s
+
+[exited with code 124]

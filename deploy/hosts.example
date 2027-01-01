@@ -1,0 +1,6 @@
+# Copy to deploy/hosts and put in your own SSH names.
+GPU=my-gpu-machine            # CUDA 12.6 or newer, g++
+GPU_DIR=qlink                 # folder there, with NVIDIA's sources in GPU_DIR/realtime
+CUDA=/usr/local/cuda          # CUDA toolkit on that machine
+AMD_BUILD=my-amd-server-a     # needs g++; NVIDIA's sources in ~/qlink/realtime, the CUDA header files in ~/qlink/cudainc
+AMD_ALSO="my-amd-server-b"    # further AMD servers: they only receive the finished program

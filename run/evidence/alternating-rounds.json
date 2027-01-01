@@ -1,0 +1,77 @@
+{
+ "rounds": {
+  "GPU machine alone": [
+   {
+    "runs_per_s": 91163,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 122077,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 62568,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 116659,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 113325,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 82838,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 114645,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 122526,
+    "other_answers": 0
+   }
+  ],
+  "all together": [
+   {
+    "runs_per_s": 118710,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 133660,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 147133,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 143219,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 121479,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 124344,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 139035,
+    "other_answers": 0
+   },
+   {
+    "runs_per_s": 99184,
+    "other_answers": 0
+   }
+  ]
+ },
+ "median": {
+  "GPU machine alone": 113985.0,
+  "all together": 129002.0
+ },
+ "pool_faster_in": "7 of 8 pairs"
+}

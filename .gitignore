@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+local/
+out/
+machines.json
+deploy/hosts
+runs/rehearsal-*/
+runs/bench-three-times.json
+runs/check.json

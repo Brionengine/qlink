@@ -1,0 +1,134 @@
+[
+ {
+  "NVIDIA DGX Spark": {
+   "runs": 576900,
+   "seconds": 5.18,
+   "runs_per_s": 111466,
+   "other_answers": 0,
+   "biggest_difference": 0.0,
+   "shares": {
+    "NVIDIA DGX Spark": 576900
+   }
+  },
+  "AMD EPYC A": {
+   "runs": 144225,
+   "seconds": 4.72,
+   "runs_per_s": 30567,
+   "other_answers": 0,
+   "biggest_difference": 0.03125,
+   "shares": {
+    "AMD EPYC A": 144225
+   }
+  },
+  "AMD EPYC B": {
+   "runs": 144225,
+   "seconds": 4.17,
+   "runs_per_s": 34590,
+   "other_answers": 0,
+   "biggest_difference": 0.03125,
+   "shares": {
+    "AMD EPYC B": 144225
+   }
+  },
+  "all together": {
+   "runs": 576900,
+   "seconds": 3.53,
+   "runs_per_s": 163305,
+   "other_answers": 0,
+   "biggest_difference": 0.03125,
+   "shares": {
+    "NVIDIA DGX Spark": 380292,
+    "AMD EPYC A": 94208,
+    "AMD EPYC B": 102400
+   }
+  }
+ },
+ {
+  "NVIDIA DGX Spark": {
+   "runs": 576900,
+   "seconds": 5.5,
+   "runs_per_s": 104797,
+   "other_answers": 0,
+   "biggest_difference": 0.0,
+   "shares": {
+    "NVIDIA DGX Spark": 576900
+   }
+  },
+  "AMD EPYC A": {
+   "runs": 144225,
+   "seconds": 6.06,
+   "runs_per_s": 23816,
+   "other_answers": 0,
+   "biggest_difference": 0.03125,
+   "shares": {
+    "AMD EPYC A": 144225
+   }
+  },
+  "AMD EPYC B": {
+   "runs": 144225,
+   "seconds": 5.77,
+   "runs_per_s": 25007,
+   "other_answers": 0,
+   "biggest_difference": 0.03125,
+   "shares": {
+    "AMD EPYC B": 144225
+   }
+  },
+  "all together": {
+   "runs": 576900,
+   "seconds": 4.78,
+   "runs_per_s": 120665,
+   "other_answers": 0,
+   "biggest_difference": 0.03125,
+   "shares": {
+    "NVIDIA DGX Spark": 408964,
+    "AMD EPYC A": 81920,
+    "AMD EPYC B": 86016
+   }
+  }
+ },
+ {
+  "NVIDIA DGX Spark": {
+   "runs": 576900,
+   "seconds": 7.35,
+   "runs_per_s": 78468,
+   "other_answers": 0,
+   "biggest_difference": 0.0,
+   "shares": {
+    "NVIDIA DGX Spark": 576900
+   }
+  },
+  "AMD EPYC A": {
+   "runs": 144225,
+   "seconds": 6.03,
+   "runs_per_s": 23922,
+   "other_answers": 0,
+   "biggest_difference": 0.03125,
+   "shares": {
+    "AMD EPYC A": 144225
+   }
+  },
+  "AMD EPYC B": {
+   "runs": 144225,
+   "seconds": 5.82,
+   "runs_per_s": 24777,
+   "other_answers": 0,
+   "biggest_difference": 0.03125,
+   "shares": {
+    "AMD EPYC B": 144225
+   }
+  },
+  "all together": {
+   "runs": 576900,
+   "seconds": 4.72,
+   "runs_per_s": 122137,
+   "other_answers": 0,
+   "biggest_difference": 0.03125,
+   "shares": {
+    "NVIDIA DGX Spark": 400772,
+    "AMD EPYC A": 86016,
+    "AMD EPYC B": 90112
+   }
+  }
+ }
+]
